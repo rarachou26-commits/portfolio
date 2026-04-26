@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Ramatoulaye THIONGANE - Étudiante en L3 Informatique à l'UAM" />
+  <title>Ramatoulaye THIONGANE | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header>
+    <nav>
+      <div class="nav-logo">RT<span>.dev</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">🏠 Accueil</a></li>
+        <li><a href="pages/about.html">👤 À propos</a></li>
+        <li><a href="pages/gallery.html">🖼️ Galerie</a></li>
+        <li><a href="pages/contact.html">✉️ Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO / ACCUEIL ========== -->
+  <div class="hero">
+    <div class="hero-photo-container">
+      <img
+        src="images/maphoto.jpeg"
+        alt="Photo de Ramatoulaye THIONGANE"
+        class="hero-photo"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <!-- Placeholder si la photo n'est pas disponible -->
+      <div style="
+        display:none;
+        width:200px; height:200px;
+        border-radius:50%;
+        background:linear-gradient(135deg,#e91e8c,#f472b6);
+        align-items:center; justify-content:center;
+        font-size:5rem;
+        border:5px solid #e91e8c;
+        margin:0 auto;
+      ">👩🏾‍💻</div>
+      <div class="hero-badge">L3 Info 🎓</div>
+    </div>
+
+    <div class="hero-content">
+      <h1>Ramatoulaye<br/><span>THIONGANE</span></h1>
+      <p class="hero-subtitle">Étudiante · Développeuse Web · UAM Diamniadio</p>
+      <p class="hero-desc">
+        Passionnée par le développement web et les nouvelles technologies, 
+        j'apprends chaque jour à créer des expériences numériques modernes 
+        et accessibles. Bienvenue sur mon portfolio !
+      </p>
+      <div class="hero-btns">
+        <a href="pages/about.html" class="btn btn-primary">En savoir plus</a>
+        <a href="pages/contact.html" class="btn btn-secondary">Me contacter</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SECTION : CE QUE JE FAIS ========== -->
+  <section>
+    <h2 class="section-title">Ce que je fais</h2>
+    <p class="section-intro">
+      Étudiante en troisième année d'informatique, je développe mes compétences 
+      dans plusieurs domaines du numérique.
+    </p>
+
+    <div class="cards-grid">
+
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Développement Web</h3>
+        <p>
+          Création de sites web modernes et responsives avec HTML5, CSS3 
+          et les bonnes pratiques du développement front-end.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🐍</div>
+        <h3>Programmation</h3>
+        <p>
+          Algorithmique, structures de données et développement 
+          en Python et C dans le cadre de mes études en informatique.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🤖</div>
+        <h3>Intelligence Artificielle</h3>
+        <p>
+          Initiation à l'IA et au Machine Learning à travers des cours 
+          en ligne depuis les États-Unis et des conférences académiques.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📡</div>
+        <h3>Réseaux & Systèmes</h3>
+        <p>
+          Étude des architectures réseau, des protocoles de communication 
+          et de l'administration des systèmes informatiques.
+        </p>
+      </div>
+
+      <div class="card" style="border-top-color:#00d4aa; background:linear-gradient(135deg,#1a1a2e,#0d2d26);">
+        <div class="card-icon">🔐</div>
+        <h3 style="color:#00d4aa;">Cybersécurité</h3>
+        <p style="color:rgba(255,255,255,0.7);">
+          Ma grande passion : sécurité des réseaux, protection des données, 
+          cryptographie et ethical hacking. La direction de ma future carrière.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== SECTION : CHIFFRES ========== -->
+  <section style="background: linear-gradient(135deg, #1a1a2e, #2d1b4e); border-radius:24px; color:white; margin-bottom:2rem;">
+    <div style="display:flex; flex-wrap:wrap; gap:2rem; justify-content:space-around; text-align:center;">
+      <div>
+        <div style="font-size:2.5rem; font-weight:bold; color:#e91e8c;">3</div>
+        <div style="font-family:Arial,sans-serif; font-size:0.9rem; color:#ccc; margin-top:0.3rem;">Années d'études</div>
+      </div>
+      <div>
+        <div style="font-size:2.5rem; font-weight:bold; color:#e91e8c;">5+</div>
+        <div style="font-family:Arial,sans-serif; font-size:0.9rem; color:#ccc; margin-top:0.3rem;">Technologies maîtrisées</div>
+      </div>
+      <div>
+        <div style="font-size:2.5rem; font-weight:bold; color:#e91e8c;">🏅</div>
+        <div style="font-family:Arial,sans-serif; font-size:0.9rem; color:#ccc; margin-top:0.3rem;">Formation Orange Digital Center</div>
+      </div>
+      <div>
+        <div style="font-size:2.5rem; font-weight:bold; color:#e91e8c;">∞</div>
+        <div style="font-family:Arial,sans-serif; font-size:0.9rem; color:#ccc; margin-top:0.3rem;">Curiosité & motivation</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <p>© 2026 <span>Ramatoulaye THIONGANE</span> · L3 Informatique · Université Amadou Mahtar Mbow · Diamniadio</p>
+    <p style="margin-top:0.3rem;">Réalisé dans le cadre du TP Web — Dr Lamine YADE</p>
+    <div style="display:flex; justify-content:center; gap:1rem; margin-top:1.2rem; flex-wrap:wrap;">
+      <a href="https://instagram.com/TON_COMPTE" target="_blank" style="background:rgba(255,255,255,0.1); color:white; padding:0.5rem 1.1rem; border-radius:50px; font-size:0.82rem; display:flex; align-items:center; gap:0.4rem; transition:background 0.3s;" onmouseover="this.style.background='#e91e8c'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">📷 Instagram</a>
+      <a href="https://tiktok.com/@TON_COMPTE" target="_blank" style="background:rgba(255,255,255,0.1); color:white; padding:0.5rem 1.1rem; border-radius:50px; font-size:0.82rem; display:flex; align-items:center; gap:0.4rem; transition:background 0.3s;" onmouseover="this.style.background='#e91e8c'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">🎵 TikTok</a>
+      <a href="https://facebook.com/TON_COMPTE" target="_blank" style="background:rgba(255,255,255,0.1); color:white; padding:0.5rem 1.1rem; border-radius:50px; font-size:0.82rem; display:flex; align-items:center; gap:0.4rem; transition:background 0.3s;" onmouseover="this.style.background='#e91e8c'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">📘 Facebook</a>
+      <a href="https://linkedin.com/in/TON_COMPTE" target="_blank" style="background:rgba(255,255,255,0.1); color:white; padding:0.5rem 1.1rem; border-radius:50px; font-size:0.82rem; display:flex; align-items:center; gap:0.4rem; transition:background 0.3s;" onmouseover="this.style.background='#e91e8c'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">💼 LinkedIn</a>
+      <a href="https://github.com/TON_COMPTE" target="_blank" style="background:rgba(255,255,255,0.1); color:white; padding:0.5rem 1.1rem; border-radius:50px; font-size:0.82rem; display:flex; align-items:center; gap:0.4rem; transition:background 0.3s;" onmouseover="this.style.background='#e91e8c'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">🐙 GitHub</a>
+    </div>
+  </footer>
+
+</body>
+</html>
